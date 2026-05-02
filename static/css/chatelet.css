@@ -629,6 +629,24 @@ hr { border: none; border-top: 1px solid var(--divider); margin: 2.5rem 0; }
 }
 .page-marker:hover { opacity: 1; color: var(--gold); }
 
+/* Marginal note (1744 edition marginalia, encoded as [Note: ...] in Gutenberg) */
+.marginal-note {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--ink-light);
+  padding: 0.15rem 0 0.15rem 0.75rem;
+  border-left: 2px solid var(--gold-pale);
+  margin: 0.25rem 0 0.4rem;
+}
+
+/* Footnote reference superscripts */
+sup a {
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 0.72em;
+}
+sup a:hover { text-decoration: underline; }
+
 /* Footnote / annotation */
 .annotation {
   font-size: 0.85rem;
