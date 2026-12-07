@@ -72,10 +72,11 @@ Publisher: Prault fils, Paris, 1744. Gallica page navigation: append `/f[N].imag
 |---|---|
 | Wikisource — Garnier ed. 1879 | https://fr.wikisource.org/wiki/Essai_sur_la_nature_du_feu_et_sur_sa_propagation/Édition_Garnier |
 | Garnier ed. — Avertissement | …/Avertissement |
+| Garnier ed. — Introduction | …/Introduction |
 | Garnier ed. — Première partie | …/Première_partie |
 | Garnier ed. — Seconde partie | …/Seconde_partie |
 
-First published 1739 in the Académie prize volume; reprinted in *Œuvres complètes de Voltaire*, tome 22, pp. 282–325 (Garnier, 1879).
+First published 1739 in the Académie prize volume; reprinted in *Œuvres complètes de Voltaire*, tome 22, pp. 279–325 (Garnier, 1879).
 
 ### Du Châtelet — French translation of Newton's *Principia Mathematica* (1759)
 

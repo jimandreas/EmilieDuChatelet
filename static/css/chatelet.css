@@ -639,8 +639,15 @@ sup a {
   color: var(--gold);
   text-decoration: none;
   font-size: 0.72em;
+  scroll-margin-top: 5rem;
+  padding: 0 0.12em;
+  border-radius: 2px;
 }
 sup a:hover { text-decoration: underline; }
+sup a:target {
+  background: var(--gold-bg);
+  outline: 2px solid var(--gold);
+}
 
 /* Footnote / annotation */
 .annotation {
@@ -650,6 +657,27 @@ sup a:hover { text-decoration: underline; }
   margin-top: 1rem;
   padding-top: 0.75rem;
   border-top: 1px solid var(--gold-pale);
+  scroll-margin-top: 5rem;
+  border-radius: 2px;
+}
+.annotation:target {
+  background: var(--gold-bg);
+  padding: 0.6rem 0.75rem;
+  border-top-color: var(--gold);
+}
+.fn-backref {
+  display: inline-block;
+  margin-right: 0.35em;
+  color: var(--gold);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0 0.25em;
+  border-radius: 2px;
+}
+.fn-backref:hover {
+  background: var(--gold-bg);
+  color: var(--gold-hover);
+  text-decoration: none;
 }
 
 /* ── Parallel Columns ──────────────────────────────────────── */
