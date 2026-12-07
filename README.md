@@ -92,4 +92,6 @@ Manuscripts (BnF): Fr. 12266, Fr. 12267, Fr. 12268 — du Châtelet's working ma
 
 ## Acknowledgements
 
-Site research, translation support, and code were developed in collaboration with **Claude** (Anthropic's AI assistant, claude.ai). Claude contributed to source identification, scholarly context, parallel reader architecture, CSS design, and English rendering of the 18th-century French texts.
+Site research, translation support, and code were developed in collaboration with **Claude** (Anthropic's AI assistant, claude.ai). Claude contributed to source identification, scholarly context, parallel reader architecture, CSS design, and initial English rendering of the 18th-century French texts.
+
+**Antigravity** (Google DeepMind's agentic AI assistant) audited the French text of du Châtelet's *Dissertation* against Project Gutenberg #73279, corrected the 1744 Prault pagination and Gallica folio markers, produced the complete 1-to-1 English re-translation (including italicized section subheaders, marginal notes, and author footnotes), implemented the row-aligned parallel reader layout, and updated the reader typography to Arial.
