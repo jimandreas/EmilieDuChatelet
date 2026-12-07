@@ -51,7 +51,7 @@ public/                 # Generated Hugo output (gitignored)
 
 ### Two-Tier Styling & Vanilla JS
 - **`themes/minimal/static/css/style.css`**: Lightweight Hugo chrome (`--max-width: 800px`, system fonts, OS `prefers-color-scheme`).
-- **`static/css/chatelet.css`**: Bespoke parchment/vellum design ("Cirey Codex") using CSS custom properties and Google Fonts (`Cormorant Garamond`, `Cormorant SC`, `IM Fell English`). Light mode uses `#f9f5eb`; dark mode uses `#1e1810` via `:root.dark` or `@media (prefers-color-scheme: dark)` (`:root:not(.light)`). Parallel columns stack to single-column on narrow viewports.
+- **`static/css/chatelet.css`**: Bespoke parchment/vellum design ("Cirey Codex") using CSS custom properties and an Arial / system sans-serif stack (no external font requests). Light mode uses `#f9f5eb`; dark mode uses `#1e1810` via `:root.dark` or `@media (prefers-color-scheme: dark)` (`:root:not(.light)`). Parallel columns stack to single-column on narrow viewports.
 - **`static/js/chatelet.js`**: Single dependency-free IIFE loaded **only** by `static/fire/*.html`:
   - **Dark mode**: Toggles `.dark`/`.light` on `<html>`, persists in `localStorage` (`chatelet-color-scheme`), and injects `.dark-toggle` into `.site-header-inner` if absent.
   - **View mode**: Toggles `.mode-en`/`.mode-fr` on `.reader-content` via `.view-toggle button[data-mode]`, persisted in `localStorage` (`chatelet-view-mode`).

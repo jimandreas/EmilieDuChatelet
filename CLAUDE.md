@@ -38,7 +38,7 @@ Hugo configuration is split across three files in `config/_default/`: `hugo.toml
 
 **`themes/minimal/static/css/style.css`** — base Hugo theme. Minimal CSS for the site chrome (nav, typography, light/dark via `prefers-color-scheme`). Max-width 800px container.
 
-**`static/css/chatelet.css`** — parallel reader theme. 23KB of bespoke parchment/vellum aesthetic using CSS Custom Properties. Google Fonts: Cormorant Garamond (display), IM Fell English (body). All color decisions must maintain WCAG AA contrast. Light mode uses warm parchment `#f9f5eb`; dark mode uses deep vellum `#1e1810`. The parallel two-column grid stacks to single-column below 900px.
+**`static/css/chatelet.css`** — parallel reader theme. Bespoke parchment/vellum aesthetic using CSS Custom Properties with an Arial / system sans-serif typography stack (no external font imports). All color decisions must maintain WCAG AA contrast. Light mode uses warm parchment `#f9f5eb`; dark mode uses deep vellum `#1e1810`. The parallel two-column grid stacks to single-column below 900px.
 
 ## JavaScript
 
