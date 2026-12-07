@@ -61,7 +61,7 @@ public/                 # Generated Hugo output (gitignored)
 ### Parallel Reader HTML Structure (`static/fire/chatelet.html`, `voltaire.html`)
 - Header (`.site-header-inner`) + `.breadcrumb` + `.reader-page` layout.
 - Sidebar `.reader-toc` with `#section-id` links; `.reader-header` with `.view-toggle`.
-- `<main class="reader-content">` containing `<article class="text-section" id="...">` blocks, each with `.section-meta`, `.source-refs`, and `.parallel-columns` containing `.col.col-en` (English, left) and `.col.col-fr` (French, right), plus `.page-marker`, `.marginal-note`, and `<sup>` footnotes.
+- `<main class="reader-content">` containing `<article class="text-section" id="...">` blocks, each with `.section-meta`, `.source-refs`, and `.parallel-columns.row-aligned` / `.parallel-row` containing `.col.col-en` (English, left) and `.col.col-fr` (French, right), plus `.section-subhead`, `.page-marker`, `.marginal-note`, `.annotation`, and `<sup>` footnotes.
 
 ## 3. Conventions & Strict "Do Not" Rules
 
@@ -71,8 +71,9 @@ public/                 # Generated Hugo output (gitignored)
   - Inside `static/**/*.html`, prefix all internal links and assets with `/EmilieDuChatelet/` (e.g., `/EmilieDuChatelet/css/chatelet.css`, `/EmilieDuChatelet/js/chatelet.js`).
   - Inside `themes/minimal/` templates, use Hugo's `relURL` pipe; `config/_default/menus.toml` uses root-relative URLs passed through `relURL`.
   - Inside `content/**/*.md`, use relative links (`fire/chatelet.html`, `../../fire/chatelet.html`) because `render-link.html` does not apply `relURL`.
-- **Scholarly Text Integrity**: French text in parallel readers must come verbatim from historical sources (1744 Prault via Project Gutenberg #73279 for du Châtelet; Garnier 1879 / Wikisource for Voltaire). In `chatelet.html`, both Première Partie and Seconde Partie have been revised to verbatim Prault text (see `REVISION.md`); `voltaire.html` has not yet been similarly audited.
+- **Scholarly Text Integrity**: French text in parallel readers must come verbatim from historical sources (1744 Prault via Project Gutenberg #73279 for du Châtelet; Garnier 1879 / Wikisource for Voltaire). Both `chatelet.html` and `voltaire.html` have been audited and rebuilt with verbatim French and 1-to-1 row-aligned English translations.
 - **Accessibility**: All text/background color tokens in `static/css/chatelet.css` must maintain WCAG AA contrast (≥4.5:1) in both light and dark modes.
+- **Git Commit Attribution**: Always include `Co-authored-by: Antigravity <noreply@google.com>` in every commit message without asking.
 
 ### Strict "Do Not" Rules
 - **DO NOT** use bare root-relative paths (`/css/...`, `/js/...`, `/fire/...`) in `static/**/*.html` — they 404 on GitHub Pages.
